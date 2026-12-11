@@ -4,11 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Token Radar: pre-token protocols ranked by implied value</title>
+<meta name="description" content="A radar for DeFi protocols with no token on record, ranked by an implied-value model over TVL, growth, maturity and chains, each with a farm plan.">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+<!-- The page is one board rendered by app.js from window.RADAR (../data.js).
+     model.js loads before app.js on purpose: it is the same model
+     implementation main.ts scores with, so the page can recompute every
+     row and show the same implied value the board carries. -->
 <a class="skip" href="#board">Skip to the board</a>
 <main id="board" tabindex="-1" aria-busy="true"></main>
+<noscript>
+<p>This radar needs JavaScript: the board is rendered in the page from data.js, with no server and no network.</p>
+</noscript>
 <script src="../data.js"></script>
 <script src="model.js"></script>
 <script src="app.js"></script>
