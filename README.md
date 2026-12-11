@@ -47,6 +47,18 @@ vaults and the rest farm differently), and a model sandbox: move the
 sliders and the table re-ranks live, while the submitted board keeps the
 shipped model.
 
+## Layout
+
+- `main.ts` — the entrypoint: snapshot in, board, data, page,
+  screenshots and dossier out.
+- `lib/model.ts` — board building, snapshot parsing and the gate checks
+  the program runs on its own output before writing it.
+- `dashboard/model.js` — the one model implementation, loaded by both
+  Node and the browser.
+- `dashboard/` — the static page: `index.html`, `app.js`, `app.css`.
+- `screenshots/` — the board, a protocol detail and a filtered view.
+- `vendor/makefun-board.ts` — the dossier builder, vendored unchanged.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=z1m833kg&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
