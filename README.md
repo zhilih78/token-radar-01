@@ -56,8 +56,8 @@ shipped model.
 - `dashboard/model.js` — the one model implementation, loaded by both
   Node and the browser.
 - `dashboard/` — the static page: `index.html`, `app.js`, `app.css`.
-- `screenshots/` — the board, a protocol detail, the Live token view and
-  the early-radar-only view: the four things a reader should see first.
+- `screenshots/` — the board, a protocol detail with its full farm plan,
+  the model sandbox and the early-radar-only view.
 - `vendor/makefun-board.ts` — the dossier builder, vendored unchanged.
 
 ---
